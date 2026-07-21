@@ -1,0 +1,2 @@
+# where-legal
+Gizlilik Politikası 
